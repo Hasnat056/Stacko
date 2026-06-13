@@ -1,0 +1,5 @@
+CLAUDE.md
+.idea
+cmake-build-debug
+*.stk
+.claude
